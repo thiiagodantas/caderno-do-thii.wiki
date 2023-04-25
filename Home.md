@@ -29,3 +29,7 @@ Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens
 1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números 
 
 Resposta: https://github.com/thiiagodantas/caderno-do-thii/blob/main/queen%20bi/multiplicacao.py
+
+2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
+
+Resposta:
