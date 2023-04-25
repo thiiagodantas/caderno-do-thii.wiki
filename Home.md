@@ -32,4 +32,4 @@ Resposta: https://github.com/thiiagodantas/caderno-do-thii/blob/main/queen%20bi/
 
 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 
-Resposta:
+Resposta:https://github.com/thiiagodantas/caderno-do-thii/blob/main/queen%20bi/idade.py
