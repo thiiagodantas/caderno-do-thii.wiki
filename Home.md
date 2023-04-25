@@ -24,3 +24,6 @@ exit()
 Identação no python(TAB) significa um bloco de código, em outras linguagens de programação usa-se {} em python usa-se a identação(TAB)
 
 Para mostrar um bloco de codigo o python utliza a identaçao em outas linguagens eles utilizam {} ja no python utilizasse o TAB ex: if 5>2: print("cinco é maior que cinco")
+
+2-Exercicio de programaçao
+1 - Faça um programa que receba a como entrada dois números inteiros e faça a multiplicação entre esses dois números Resposta:
