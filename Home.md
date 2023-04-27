@@ -51,4 +51,4 @@ R:define e = Character('Jennie')
 
 3.4 - Como exibir a fala do personagem?
 
-R:
+R::LABEL START utilizamos este name tag para adicionar falas, e com as abreviações (como "e","b" etc) ditamos quem ira falar.
