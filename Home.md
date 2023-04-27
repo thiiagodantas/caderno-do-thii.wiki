@@ -33,3 +33,22 @@ Resposta: https://github.com/thiiagodantas/caderno-do-thii/blob/main/queen%20bi/
 2.2 - Faça um programa que pergunte ao usuario sua idade, o programa responde se ele é de maior ou menor de idade
 
 Resposta:https://github.com/thiiagodantas/caderno-do-thii/blob/main/queen%20bi/idade.py
+
+3 - Jogo RENPY
+Perguntas:
+
+3.1 - O que é RENPY?
+
+R:O Ren'Py Visual Novel Engine é uma ferramenta de construção de jogos [open source]que facilita a criação de [visual novels], um sub-gênero de jogos de aventura, onde o jogador assume o lugar do personagem principal, cuja, interações se dão mais por escolhas narrativas.
+
+3.2 - Como feito para instalar e criar um novo jogo no RENPY?
+
+R: Para a instalação do RENPY é só pesquisar pelo site oficial da RENPY e instalar o aplicativo; A criação de um novo jogo está visível na pagina inicial da RENPY: Create New Project
+
+3.3 - Qual o comando para criar um novo personagem?
+
+R:define e = Character('Jennie')
+
+3.4 - Como exibir a fala do personagem?
+
+R:e "Você acabou de criar um jogo RENPY"
