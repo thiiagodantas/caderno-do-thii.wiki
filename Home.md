@@ -51,4 +51,4 @@ R:define e = Character('Jennie')
 
 3.4 - Como exibir a fala do personagem?
 
-R:e "Você acabou de criar um jogo RENPY"
+R:
