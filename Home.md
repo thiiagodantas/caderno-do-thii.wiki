@@ -84,4 +84,4 @@ label ensaio2:
 
 label marry:
 
-    b "De qualquer modo é melhor irmos logo."``
+    b "De qualquer modo é melhor irmos logo."
