@@ -51,4 +51,10 @@ R:define e = Character('Jennie')
 
 3.4 - Como exibir a fala do personagem?
 
-R::LABEL START utilizamos este name tag para adicionar falas, e com as abreviações (como "e","b" etc) ditamos quem ira falar.
+R:: label start:
+
+     f "olá eu sou o Fulano. Qual seu nome?"
+
+     c "Meu nome é Ciclano, prazer em conhece-lo Fulano"
+
+     "Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"
