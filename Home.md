@@ -58,3 +58,30 @@ R:: label start:
      c "Meu nome é Ciclano, prazer em conhece-lo Fulano"
 
      "Eu sou o narrador, a fala é dita diretamente sem especificar o personagem"
+
+4 - Menu interativo RENPY
+
+4.1 - Descreva como Criar um menu interativo na Engine RENPY, mostre um exemplo de código:
+
+R:Primeiro temos que decidir a pergunta a ser feita, depois disso determinar as respostas, uma para sim e outra para não, após isso colocar aas ações a serem feitas depois da decisão tomada. A seguir um exemplo do codigo. menu:
+
+`"Claro que sim,vamos.":`
+    `jump ensaio1`
+
+`"Me desculpe, eu adoraria mas irei ensaiar com o meu grupo.":`
+    `jump ensaio2`
+
+label ensaio1:
+
+    b "Vamos então as meninas vão amar te conhecer"
+    jump marry
+
+label ensaio2:
+
+    b "Tudo bem, nos vemos por ai."
+
+    jump marry
+
+label marry:
+
+    b "De qualquer modo é melhor irmos logo."``
