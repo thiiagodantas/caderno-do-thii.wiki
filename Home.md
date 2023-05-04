@@ -85,3 +85,5 @@ label ensaio2:
 label marry:
 
     b "De qualquer modo é melhor irmos logo."
+
+Fluxograma:https://drive.google.com/file/d/1-DPBaAfxQ-VKovfOnKmAY57WNhlrP-Pu/view?usp=sharing
